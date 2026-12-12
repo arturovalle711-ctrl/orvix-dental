@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="Avatar minimalista de dentista">
+  <title>Avatar Orvix Dental</title>
+  <circle cx="512" cy="512" r="440" fill="#FFFFFF"/>
+  <!-- Uniforme -->
+  <path d="M220 900
+           C248 760 352 690 430 674
+           L594 674
+           C672 690 776 760 804 900
+           Z" fill="#29A99F"/>
+  <!-- Cuello: pequeño tramo añadido para unir cabeza y uniforme -->
+  <path d="M430 650
+           L594 650
+           L594 704
+           L512 780
+           L430 704 Z" fill="#F2B98F"/>
+  <!-- Cuello de la camisa -->
+  <path d="M386 674
+           L448 674
+           L512 748
+           L576 674
+           L638 674
+           L552 790
+           L472 790 Z" fill="#C7E7DF"/>
+  <!-- Cabeza redonda -->
+  <circle cx="512" cy="430" r="210" fill="#F5BD96"/>
+</svg>

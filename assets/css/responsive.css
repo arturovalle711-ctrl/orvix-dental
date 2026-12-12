@@ -1,0 +1,403 @@
+/* ========================================
+   ORVIX DENTAL | RESPONSIVE
+   Reglas para tablet, móvil y accesibilidad.
+   Se carga después de styles.css.
+======================================== */
+
+@media (max-width: 900px) {
+  .main-nav {
+    gap: 15px;
+  }
+
+  .hero-grid {
+    gap: 30px;
+  }
+
+  .hero-visual {
+    min-height: 460px;
+  }
+
+  .team-grid,
+  .faq-grid,
+  .location-grid {
+    gap: 45px;
+  }
+
+  .contact-panel {
+    padding: 50px 40px;
+  }
+}
+
+@media (max-width: 700px) {
+  .container {
+    width: min(100% - 36px, 540px);
+  }
+
+  .section {
+    padding: 75px 0;
+  }
+
+  .site-header {
+    height: 70px;
+  }
+
+  .menu-toggle {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 10px;
+  }
+
+  .menu-toggle span {
+    width: 22px;
+    height: 2px;
+    background: var(--ink);
+  }
+
+  .main-nav {
+    display: none;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    right: 0;
+    background: #f7fbfa;
+    padding: 20px 24px 25px;
+    flex-direction: column;
+    gap: 20px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .main-nav.open {
+    display: flex;
+  }
+
+  .nav-cta {
+    padding: 11px 12px;
+    font-size: 11px;
+  }
+
+  .brand {
+    font-size: 19px;
+  }
+
+  .hero {
+    padding-top: 55px;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .hero h1 {
+    font-size: 58px;
+    letter-spacing: -3.5px;
+  }
+
+  .hero-lead {
+    font-size: 14px;
+  }
+
+  .hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .hero-proof {
+    margin-top: 32px;
+  }
+
+  .hero-visual {
+    min-height: 390px;
+  }
+
+  .hero-photo {
+    inset: 0 10px 20px 10px;
+  }
+
+  .floating-note {
+    left: 0;
+    bottom: 40px;
+  }
+
+  .hero-stamp {
+    right: -2px;
+    top: 25px;
+    width: 88px;
+    height: 88px;
+  }
+
+  .hero-bottom {
+    font-size: 8px;
+    gap: 12px;
+  }
+
+  .intro-grid,
+  .team-grid,
+  .faq-grid,
+  .location-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .intro-text {
+    padding-top: 0;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    margin-top: 45px;
+  }
+
+  .value-card h3 {
+    margin: 13px 0 7px;
+  }
+
+  .section-heading {
+    display: block;
+  }
+
+  .section-heading > p {
+    margin-top: 15px;
+  }
+
+  .service-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .service-card {
+    padding: 20px;
+    min-height: 245px;
+  }
+
+  .service-card h3 {
+    font-size: 16px;
+  }
+
+  .team-art {
+    min-height: 390px;
+  }
+
+  .team-copy {
+    padding-top: 15px;
+  }
+
+  .facility-gallery {
+    height: auto;
+    grid-template-columns: 1fr;
+  }
+
+  .facility-main {
+    height: 300px;
+  }
+
+  .facility-side {
+    min-height: 360px;
+  }
+
+  .facility-small {
+    min-height: 190px;
+  }
+
+  .facility-quote {
+    min-height: 170px;
+  }
+
+  .faq-grid {
+    gap: 20px;
+  }
+
+  .location-grid {
+    gap: 30px;
+  }
+
+  .map-placeholder {
+    height: 300px;
+  }
+
+  .contact {
+    padding-bottom: 65px;
+  }
+
+  .contact-panel {
+    padding: 38px 25px;
+    display: block;
+  }
+
+  .contact-actions {
+    text-align: left;
+    margin-top: 28px;
+  }
+
+  .contact-actions .btn-chat {
+    margin-top: 12px;
+  }
+
+  .footer-top {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .footer-top p {
+    order: 3;
+    width: 100%;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .cookie-banner {
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    display: block;
+    padding: 16px;
+  }
+
+  .cookie-actions {
+    margin-top: 13px;
+  }
+
+  .calendar-dialog {
+    padding: 18px;
+  }
+
+  .calendar-frame-wrap {
+    min-height: 400px;
+    height: 60vh;
+  }
+
+  .calendar-frame-wrap iframe {
+    min-height: 550px;
+  }
+}
+
+@media (max-width: 390px) {
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nav-cta {
+    font-size: 10px;
+    gap: 6px;
+  }
+
+  .hero h1 {
+    font-size: 51px;
+  }
+
+  .hero-bottom {
+    letter-spacing: .7px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *:before,
+  *:after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media (min-width: 701px) {
+  .hero-grid {
+    gap: 58px;
+  }
+
+  .hero-lead {
+    max-width: 410px;
+  }
+
+  .service-card {
+    min-height: 235px;
+  }
+}
+
+@media (max-width: 700px) {
+  .hero-visual {
+    min-height: 350px;
+  }
+
+  .hero-proof {
+    margin-top: 26px;
+  }
+
+  .service-card {
+    min-height: 220px;
+  }
+
+}
+
+/* Mejoras adaptativas adicionales */
+@media (max-width: 700px) {
+  html { -webkit-text-size-adjust: 100%; }
+  body { overflow-x: hidden; }
+  img, svg, video, iframe { max-width: 100%; }
+  .container { width: min(100% - 32px, 540px); }
+  .hero h1 { font-size: clamp(2.85rem, 11vw, 3.625rem); }
+  .section-heading h2, .contact-panel h2 { overflow-wrap: anywhere; }
+  .contact-actions .btn, .hero-actions .btn { max-width: 100%; }
+  .footer-bottom a { display: inline-block; margin: 3px 8px 3px 0; }
+}
+
+@media (max-width: 480px) {
+  .container { width: min(100% - 28px, 540px); }
+  .hero h1 { font-size: clamp(2.55rem, 10.5vw, 3.15rem); letter-spacing: -2.5px; }
+  .service-grid { gap: 12px; }
+  .service-card { padding: 16px; }
+  .contact-panel { padding: 30px 20px; }
+  .calendar-dialog { width: calc(100% - 20px); max-height: calc(100dvh - 20px); overflow-y: auto; }
+  .calendar-frame-wrap { height: 58dvh; min-height: 360px; }
+}
+
+@media (hover: none) and (pointer: coarse) {
+  .btn, .main-nav a { -webkit-tap-highlight-color: transparent; }
+  .btn { min-height: 44px; }
+}
+
+/* El lanzador automático se oculta: el acceso al chat es el botón de contacto. */
+.lc_text-widget { display: none !important; visibility: hidden !important; }
+
+/* Chat modal: adapta el panel del proveedor a pantallas táctiles y pequeñas. */
+@media (max-width: 600px) {
+  .chat-modal-close {
+    top: max(10px, env(safe-area-inset-top));
+    right: max(10px, env(safe-area-inset-right));
+    width: 42px;
+    height: 42px;
+  }
+  body.chat-open #lc_chat-widget,
+  body.chat-open .lc-chat-widget,
+  body.chat-open iframe[id*="chat"],
+  body.chat-open iframe[src*="leadconnector"],
+  body.chat-open iframe[src*="msgsndr"] {
+    width: calc(100vw - 20px) !important;
+    height: calc(100dvh - 76px) !important;
+    max-height: calc(100dvh - 76px) !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .chat-modal-backdrop { padding: 10px; }
+  .chat-dialog {
+    width: calc(100vw - 20px);
+    height: calc(100dvh - 20px);
+    min-height: 0;
+    border-radius: 16px;
+  }
+  .chat-modal-close {
+    top: 8px;
+    right: 8px;
+    width: 40px;
+    height: 40px;
+  }
+}
