@@ -48,7 +48,7 @@
     "https://link.digitalownersystem.com/js/form_embed.js");
 
   // El seguimiento se activa solo tras consentimiento explícito de analítica.
-  const consentKey = "orvix-analytics-consent";
+  /* const consentKey = "orvix-analytics-consent";
   const trackingId = config.trackingId || "tk_594acd9ea93d4fae8b400f0cfb126860";
   const banner = $("#cookie-banner");
   const loadTracking = () => loadScriptOnce("digitalowner-external-tracking",
@@ -56,7 +56,7 @@
       "data-tracking-id": trackingId
     });
   let consent = null;
-  try { consent = localStorage.getItem(consentKey); } catch (_) { /* almacenamiento restringido */ }
+  try { consent = localStorage.getItem(consentKey); } catch (_) { // almacenamiento restringido }
   if (consent === "accepted") loadTracking();
   if (!consent && banner) banner.hidden = false;
   $("#accept-cookies")?.addEventListener("click", () => {
@@ -67,6 +67,7 @@
     try { localStorage.setItem(consentKey, "rejected"); } catch (_) {}
     banner.hidden = true;
   });
+  */
 
   // Modal de citas: abre/cierra, Escape y retorno del foco.
   const modal = $("#calendar-modal");
